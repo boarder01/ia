@@ -1,0 +1,5 @@
+__pycache__/
+*.npz
+mnist_resultats.json
+convolution_resultats.json
+decalage_resultats.json
